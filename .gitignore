@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+app_pesado.py
+requirements_pesado.txt
+.env
